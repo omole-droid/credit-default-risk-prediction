@@ -2,7 +2,7 @@
 
 MSc dissertation project: a 3×2 factorial comparison of credit default prediction models
 on the [Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk)
-Kaggle dataset — three feature tiers crossed with two model families, evaluated not just
+Kaggle dataset: three feature tiers crossed with two model families, evaluated not just
 on accuracy but on interpretability, statistical significance, and fairness.
 
 ## What it does
@@ -19,7 +19,7 @@ Six models (M1–M6), built from three feature tiers × two model families:
   bureau_balance, previous_application, credit_card_balance, POS_CASH_balance,
   installments_payments), with sparsity and multicollinearity diagnostics at each stage
 - **Graph feature engineering** via a leak-safe KNN graph featurizer (fit on train,
-  transformed on val/test only — no leakage)
+  transformed on val/test only, so there's no leakage)
 - **Leak-safe preprocessing**: L1-regularised feature selection and CV scoring are refit
   within each fold, not on the full dataset first
 - **SHAP interpretability** for all six models (TreeExplainer for LightGBM,
