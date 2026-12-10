@@ -50,6 +50,10 @@ Best-performing configuration: **M4, Relational (LightGBM)**. Adding relational 
 gave the largest single jump in performance; the graph-topology features added only a
 marginal further improvement on top of that.
 
+## Data dictionary
+
+See [`DATA_DICTIONARY.md`](DATA_DICTIONARY.md) for the source tables, field and feature definitions, data quality issues and limitations.
+
 ## Tech stack
 
 Python · Pandas · scikit-learn · LightGBM · SHAP · NetworkX · Fairlearn
